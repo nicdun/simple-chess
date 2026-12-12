@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import Lesson from '../components/Lesson.svelte';
+import { lektionen } from '../lib/kurs';
+
+export function getStaticPaths() {
+  return lektionen.map((l, i) => ({ params: { id: l.id }, props: { i } }));
+}
+const { i } = Astro.props;
+const l = lektionen[i];
+const n = lektionen[i + 1];
+const next = n ? { url: `${import.meta.env.BASE_URL}${n.id}/`, t: n.t } : null;
+const { kapitel, ...lesson } = l;
+---
+<Base title={`${l.t} · Schach lernen`} description={l.d} aktiv={l.id} nav>
+  <Lesson client:load lesson={lesson} kapitel={kapitel} next={next} />
+</Base>

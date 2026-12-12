@@ -1,0 +1,233 @@
+{
+ "titel": "Endspiel",
+ "lektionen": [
+  {
+   "id": "quadrat",
+   "t": "Die Quadratregel",
+   "d": "Kann der König den Bauern noch einholen? Zeichne das Quadrat vom Bauern bis zur letzten Reihe. Steht der König darin oder kann er hineinziehen, holt er ihn ein.",
+   "fen": "8/8/8/5k2/P7/8/8/7K w - - 0 1",
+   "start": {
+    "n": "Das Quadrat des Bauern a4 reicht von a4 bis e8. Der König f5 steht knapp außerhalb.",
+    "h": [
+     "a4",
+     "b4",
+     "c4",
+     "d4",
+     "e4",
+     "a5",
+     "b5",
+     "c5",
+     "d5",
+     "e5",
+     "a6",
+     "b6",
+     "c6",
+     "d6",
+     "e6",
+     "a7",
+     "b7",
+     "c7",
+     "d7",
+     "e7",
+     "a8",
+     "b8",
+     "c8",
+     "d8",
+     "e8"
+    ]
+   },
+   "steps": [
+    {
+     "m": "a5",
+     "bad": {
+      "m": [
+       "Kg2",
+       "Ke5",
+       "a5",
+       "Kd6",
+       "a6",
+       "Kc7",
+       "a7",
+       "Kb7"
+      ],
+      "g": "?",
+      "n": "<b>Kg2?</b> verschenkt ein Tempo. Jetzt steht der König im Quadrat und holt den Bauern ein."
+     },
+     "n": "Das Quadrat schrumpft mit jedem Bauernzug.",
+     "h": [
+      "a5",
+      "b5",
+      "c5",
+      "d5",
+      "a6",
+      "b6",
+      "c6",
+      "d6",
+      "a7",
+      "b7",
+      "c7",
+      "d7",
+      "a8",
+      "b8",
+      "c8",
+      "d8"
+     ]
+    },
+    {
+     "m": "Ke6",
+     "n": "Der König rennt, ist aber noch nicht drin."
+    },
+    {
+     "m": "a6"
+    },
+    {
+     "m": "Kd7"
+    },
+    {
+     "m": "a7"
+    },
+    {
+     "m": "Kc7"
+    },
+    {
+     "m": "a8=Q",
+     "n": "Ein Feld zu spät. Stünde der König am Anfang auf e5, hätte er den Bauern geholt."
+    }
+   ]
+  },
+  {
+   "id": "opposition",
+   "t": "Die Opposition",
+   "d": "Stehen sich die Könige mit einem Feld Abstand gegenüber, muss der, der am Zug ist, weichen. Wer die Opposition hat, gewinnt das Bauernendspiel.",
+   "fen": "8/4k3/8/4K3/4P3/8/8/8 b - - 0 1",
+   "start": {
+    "n": "Weiß hat die Opposition, denn Schwarz ist am Zug und muss den Weg freigeben.",
+    "h": [
+     "e5",
+     "e7"
+    ]
+   },
+   "steps": [
+    {
+     "m": "Kd7",
+     "n": "Schwarz weicht nach links …"
+    },
+    {
+     "m": "Kf6",
+     "g": "!",
+     "n": "… und Weiß geht rechts vorbei.",
+     "a": [
+      "f6f7"
+     ],
+     "bad": {
+      "m": [
+       "Kd5",
+       "Ke7"
+      ],
+      "g": "?",
+      "n": "<b>Kd5?</b> Jetzt hat Schwarz die Opposition. Weiß kommt nicht mehr durch, die Partie ist remis."
+     }
+    },
+    {
+     "m": "Ke8"
+    },
+    {
+     "m": "e5",
+     "n": "Jetzt marschiert der Bauer, der König geleitet ihn."
+    },
+    {
+     "m": "Kf8"
+    },
+    {
+     "m": "e6"
+    },
+    {
+     "m": "Ke8"
+    },
+    {
+     "m": "e7",
+     "n": "Der König f6 deckt den Bauern."
+    },
+    {
+     "m": "Kd7"
+    },
+    {
+     "m": "Kf7",
+     "n": "Das Umwandlungsfeld e8 ist gesichert."
+    },
+    {
+     "m": "Kd6"
+    },
+    {
+     "m": "e8=Q",
+     "n": "Gewonnen. Merksatz: König vor den Bauern, dann Opposition."
+    }
+   ]
+  },
+  {
+   "id": "patt",
+   "t": "Die Pattfalle",
+   "d": "Dieselbe Stellung, aber Weiß ist am Zug. Jetzt hat Schwarz die Opposition und hält remis, notfalls durch Patt.",
+   "fen": "8/4k3/8/4K3/4P3/8/8/8 w - - 0 1",
+   "start": {
+    "n": "Weiß muss mit dem König weichen, der Bauer kann nicht ziehen."
+   },
+   "steps": [
+    {
+     "m": "Kf5",
+     "n": "Weiß versucht es über die Seite."
+    },
+    {
+     "m": "Kf7",
+     "n": "Schwarz nimmt die Opposition wieder ein.",
+     "h": [
+      "f5",
+      "f7"
+     ]
+    },
+    {
+     "m": "e5"
+    },
+    {
+     "m": "Ke7"
+    },
+    {
+     "m": "e6"
+    },
+    {
+     "m": "Ke8",
+     "g": "!",
+     "n": "Der einzige Zug: direkt vor den Bauern.",
+     "bad": {
+      "m": [
+       "Kf8",
+       "Kf6",
+       "Ke8",
+       "e7",
+       "Kd7",
+       "Kf7"
+      ],
+      "g": "??",
+      "n": "<b>Kf8??</b> verliert: Weiß bekommt die Opposition, der Bauer läuft durch."
+     }
+    },
+    {
+     "m": "Kf6"
+    },
+    {
+     "m": "Kf8"
+    },
+    {
+     "m": "e7+"
+    },
+    {
+     "m": "Ke8"
+    },
+    {
+     "m": "Ke6",
+     "n": "<b>Patt.</b> Schwarz ist nicht im Schach, hat aber keinen legalen Zug. Das ist remis."
+    }
+   ]
+  }
+ ]
+}

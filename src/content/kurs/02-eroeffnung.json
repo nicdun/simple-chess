@@ -1,0 +1,169 @@
+{
+ "titel": "Eröffnung",
+ "lektionen": [
+  {
+   "id": "prinzipien",
+   "t": "Drei Eröffnungsprinzipien",
+   "d": "Erstens: das Zentrum besetzen. Zweitens: Springer und Läufer schnell entwickeln. Drittens: früh rochieren.",
+   "start": {
+    "n": "Die vier Zentrumsfelder d4, e4, d5 und e5 sind der wichtigste Raum am Brett.",
+    "h": [
+     "d4",
+     "e4",
+     "d5",
+     "e5"
+    ]
+   },
+   "steps": [
+    {
+     "m": "e4",
+     "n": "Prinzip 1: Zentrum. Der Bauer öffnet gleichzeitig Wege für Dame und Läufer.",
+     "a": [
+      "f1c4",
+      "d1h5"
+     ]
+    },
+    {
+     "m": "e5"
+    },
+    {
+     "m": "Nf3",
+     "n": "Prinzip 2: Entwicklung mit Tempo. Der Springer greift e5 an.",
+     "a": [
+      "!f3e5"
+     ]
+    },
+    {
+     "m": "Nc6",
+     "n": "Schwarz entwickelt und deckt."
+    },
+    {
+     "m": "Bc4",
+     "n": "Italienische Partie. Der Läufer zielt auf f7, das nur vom König gedeckt ist.",
+     "a": [
+      "c4f7"
+     ]
+    },
+    {
+     "m": "Bc5",
+     "n": "Schwarz macht es genauso und zielt auf f2.",
+     "a": [
+      "c5f2"
+     ]
+    },
+    {
+     "m": "O-O",
+     "bad": {
+      "m": [
+       "Ng5",
+       "Qxg5"
+      ],
+      "g": "?",
+      "n": "<b>4.Sg5?</b> greift mit einer einzigen Figur f7 an, statt zu entwickeln. Die Dame schlägt den Springer einfach: 4…Dxg5."
+     },
+     "n": "Prinzip 3: Rochade. Der König ist in Sicherheit, der Turm kommt ins Spiel."
+    },
+    {
+     "m": "Nf6",
+     "n": "Schwarz greift e4 an.",
+     "a": [
+      "!f6e4"
+     ]
+    },
+    {
+     "m": "d3",
+     "n": "Ruhig gedeckt. Jetzt kann auch der Läufer c1 heraus.",
+     "a": [
+      "c1g5"
+     ]
+    },
+    {
+     "m": "d6"
+    },
+    {
+     "m": "c3",
+     "n": "Weiß bereitet d4 vor, um das Zentrum zu erweitern.",
+     "a": [
+      "d3d4"
+     ]
+    },
+    {
+     "m": "O-O",
+     "n": "Beide Seiten haben alle drei Prinzipien erfüllt. Eine gesunde Stellung, von hier beginnt das Mittelspiel."
+    }
+   ]
+  },
+  {
+   "id": "schaefer",
+   "t": "Schäfermatt abwehren",
+   "d": "Die beliebteste Anfängerfalle: Dame und Läufer greifen gemeinsam f7 an. Wer sie kennt, fällt nie darauf herein.",
+   "start": {
+    "n": "Beobachte das Feld f7. Es ist am Anfang nur vom König gedeckt.",
+    "h": [
+     "f7"
+    ]
+   },
+   "steps": [
+    {
+     "m": "e4"
+    },
+    {
+     "m": "e5"
+    },
+    {
+     "m": "Bc4",
+     "n": "Der Läufer zielt auf f7.",
+     "a": [
+      "!c4f7"
+     ]
+    },
+    {
+     "m": "Nc6"
+    },
+    {
+     "m": "Qh5",
+     "n": "Die Dame kommt dazu und droht Dxf7 matt.",
+     "a": [
+      "!h5f7",
+      "!c4f7"
+     ]
+    },
+    {
+     "m": "g6",
+     "g": "!",
+     "n": "<b>Die Abwehr:</b> g6 vertreibt die Dame mit Tempo.",
+     "a": [
+      "g6h5"
+     ],
+     "bad": {
+      "m": [
+       "Nf6",
+       "Qxf7#"
+      ],
+      "g": "??",
+      "n": "<b>3…Sf6??</b> greift die Dame an, übersieht aber die Drohung: 4.Dxf7# ist Matt. Das ist das Schäfermatt."
+     }
+    },
+    {
+     "m": "Qf3",
+     "n": "Die Dame bleibt hartnäckig und droht erneut auf f7.",
+     "a": [
+      "!f3f7"
+     ]
+    },
+    {
+     "m": "Nf6",
+     "n": "Der Springer stellt sich dazwischen. Schwarz steht jetzt gut: Weiß hat die Dame zu früh gezogen und Zeit verloren."
+    }
+   ],
+   "puzzle": {
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+    "q": "Schwarz hat 3…Sf6?? gespielt. Setze matt.",
+    "sol": [
+     "Qxf7#"
+    ],
+    "hint": "Die Dame und der Läufer zielen beide auf dasselbe Feld."
+   }
+  }
+ ]
+}

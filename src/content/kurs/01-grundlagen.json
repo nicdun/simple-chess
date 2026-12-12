@@ -1,0 +1,209 @@
+{
+ "titel": "Grundlagen",
+ "lektionen": [
+  {
+   "id": "figuren",
+   "type": "explore",
+   "t": "Wie die Figuren ziehen",
+   "d": "Wähle eine Figur und klicke auf eines der markierten Felder. Die Punkte zeigen jedes Feld, das sie von dort aus erreicht."
+  },
+  {
+   "id": "notation",
+   "t": "Notation lesen",
+   "d": "Jede Partie lässt sich aufschreiben. Wer die Notation lesen kann, versteht jedes Schachbuch. Unten findest du jederzeit die Tabelle mit allen Zeichen.",
+   "start": {
+    "n": "Jedes Feld hat einen Namen: zuerst die <b>Linie</b> (Buchstabe a bis h, von links nach rechts), dann die <b>Reihe</b> (Zahl 1 bis 8, von Weiß aus gesehen). Die blauen Felder heißen d1 und e8.",
+    "h": [
+     "d1",
+     "e8"
+    ]
+   },
+   "steps": [
+    {
+     "m": "e4",
+     "n": "<b>1.e4</b> heißt: Weiß macht seinen <b>ersten</b> Zug. Die Zahl mit Punkt ist die Zugnummer. Bei Bauern schreibt man keinen Buchstaben, nur das Zielfeld: e4."
+    },
+    {
+     "m": "e5",
+     "n": "<b>1…e5</b>: Die drei Punkte bedeuten, dass jetzt <b>Schwarz</b> im ersten Zug antwortet. Ein „Zug“ in der Zählung besteht also aus einem weißen und einem schwarzen Halbzug."
+    },
+    {
+     "m": "Nf3",
+     "n": "<b>2.Sf3</b>: Zweiter Zug von Weiß. Das S steht für <b>Springer</b>, danach kommt das Zielfeld. Die Buchstaben: K König, D Dame, T Turm, L Läufer, S Springer.",
+     "a": [
+      "!f3e5"
+     ]
+    },
+    {
+     "m": "Nc6",
+     "n": "<b>2…Sc6</b>: Zweiter Zug von Schwarz. Der Springer deckt den Bauern e5.",
+     "a": [
+      "c6e5"
+     ],
+     "bad": {
+      "m": [
+       "f6",
+       "Nxe5",
+       "fxe5",
+       "Qh5+"
+      ],
+      "g": "?",
+      "n": "<b>2…f6?</b> deckt e5 zwar auch, öffnet aber die Diagonale zum König. Nach 3.Sxe5! fxe5? 4.Dh5+ greift Weiß mit Schach an und gewinnt."
+     }
+    },
+    {
+     "m": "Bb5",
+     "n": "<b>3.Lb5</b>: Das ist der <b>dritte</b> Zug von Weiß, L steht für Läufer. Diese Eröffnung heißt Spanische Partie."
+    },
+    {
+     "m": "a6",
+     "n": "<b>3…a6</b>: Schwarz fragt den Läufer, wohin er will."
+    },
+    {
+     "m": "Bxc6",
+     "n": "<b>4.Lxc6</b>: Das <b>x</b> bedeutet „schlägt“. Der Läufer schlägt den Springer auf c6."
+    },
+    {
+     "m": "dxc6",
+     "n": "<b>4…dxc6</b>: Schlägt ein Bauer, schreibt man die Linie, von der er kommt: der d-Bauer schlägt auf c6."
+    },
+    {
+     "m": "O-O",
+     "n": "<b>5.O-O</b>: kurze Rochade. Die lange Rochade schreibt man O-O-O. Weitere Zeichen wie + (Schach), # (Matt), ? (Fehler) und ?? (grober Fehler) stehen in der Tabelle unten."
+    }
+   ]
+  },
+  {
+   "id": "rochade",
+   "t": "Die Rochade",
+   "d": "Der einzige Zug, bei dem zwei Figuren gleichzeitig ziehen: König zwei Felder zur Seite, der Turm springt über ihn.",
+   "fen": "r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1",
+   "start": {
+    "n": "Bedingungen: König und Turm haben noch nicht gezogen, zwischen ihnen steht nichts, und der König steht nicht im Schach, zieht nicht durch ein angegriffenes Feld und landet nicht im Schach.",
+    "a": [
+     "e1g1",
+     "e1c1"
+    ]
+   },
+   "steps": [
+    {
+     "m": "O-O",
+     "bad": {
+      "m": [
+       "Kf1"
+      ],
+      "g": "?",
+      "n": "<b>Kf1?</b> Zieht der König von Hand, ist das Rochaderecht für immer verloren. Der Turm h1 bleibt eingesperrt."
+     },
+     "n": "<b>Kurze Rochade (O-O)</b>: König e1 nach g1, Turm h1 nach f1. Der König steht danach sicher hinter seinen Bauern."
+    },
+    {
+     "m": "O-O-O",
+     "n": "<b>Lange Rochade (O-O-O)</b>: König e8 nach c8, Turm a8 nach d8. Der Turm steht sofort auf der offenen Mittellinie."
+    }
+   ]
+  },
+  {
+   "id": "enpassant",
+   "t": "Schlagen en passant",
+   "d": "Zieht ein Bauer zwei Felder und landet direkt neben einem gegnerischen Bauern, darf dieser ihn so schlagen, als wäre er nur ein Feld gezogen.",
+   "fen": "4k3/3p4/8/4P3/8/8/8/4K3 b - - 0 1",
+   "start": {
+    "n": "Der weiße Bauer e5 wartet. Schwarz ist am Zug.",
+    "h": [
+     "e5"
+    ]
+   },
+   "steps": [
+    {
+     "m": "d5",
+     "n": "Der d-Bauer zieht zwei Felder und läuft am Bauern e5 vorbei.",
+     "a": [
+      "e5d6"
+     ]
+    },
+    {
+     "m": "exd6",
+     "bad": {
+      "m": [
+       "Kd2",
+       "Kd7"
+      ],
+      "g": "?",
+      "n": "<b>Kd2?</b> Wer nicht sofort schlägt, verliert das Recht. Danach kann der Bauer d5 nicht mehr en passant geschlagen werden."
+     },
+     "n": "<b>exd6 e.p.</b>: Weiß schlägt im Vorbeigehen auf d6. Das geht nur im direkt folgenden Zug."
+    }
+   ]
+  },
+  {
+   "id": "umwandlung",
+   "t": "Bauernumwandlung",
+   "d": "Ein Bauer, der die letzte Reihe erreicht, verwandelt sich in Dame, Turm, Läufer oder Springer. Fast immer wählt man die Dame.",
+   "fen": "8/P6k/8/8/8/8/8/K7 w - - 0 1",
+   "start": {
+    "n": "Der Bauer a7 ist ein Feld vor dem Ziel.",
+    "a": [
+     "a7a8"
+    ]
+   },
+   "steps": [
+    {
+     "m": "a8=Q",
+     "bad": {
+      "m": [
+       "a8=B"
+      ],
+      "g": "?",
+      "n": "<b>a8=L?</b> Ein Läufer statt einer Dame verschenkt viel Kraft. Mit Läufer und König allein kann man nicht einmal mattsetzen."
+     },
+     "n": "<b>a8=D</b>: Aus dem Bauern wird eine Dame. Darum ist ein Freibauer im Endspiel so wertvoll."
+    }
+   ]
+  },
+  {
+   "id": "matt",
+   "t": "Schach und Matt",
+   "d": "Schach heißt: der König ist angegriffen. Matt heißt: er kann dem Angriff nicht entkommen. Dann ist die Partie vorbei.",
+   "start": {
+    "n": "Das schnellste Matt der Welt, das Narrenmatt. Achte darauf, was mit der Diagonale e1–h4 passiert.",
+    "a": [
+     "!d8h4"
+    ]
+   },
+   "steps": [
+    {
+     "m": "f3",
+     "g": "?",
+     "n": "Ein schwacher Zug: er öffnet die Diagonale zum König."
+    },
+    {
+     "m": "e5",
+     "n": "Schwarz macht der Dame den Weg frei."
+    },
+    {
+     "m": "g4",
+     "g": "??",
+     "n": "Der zweite schwere Fehler.",
+     "a": [
+      "!d8h4"
+     ],
+     "bad": {
+      "ok": 1,
+      "m": [
+       "e4",
+       "Qh4+",
+       "g3"
+      ],
+      "g": "!",
+      "n": "Richtig wäre zum Beispiel <b>2.e4!</b>. Selbst nach 2…Dh4+ stellt Weiß einfach 3.g3 dazwischen, und nichts passiert."
+     }
+    },
+    {
+     "m": "Qh4#",
+     "n": "<b>Dh4#</b>: Schach, und der König kann nicht ausweichen, nicht schlagen und nichts dazwischenstellen. Matt nach zwei Zügen. Lehre: die Bauern vor dem König nicht leichtfertig ziehen."
+    }
+   ]
+  }
+ ]
+}

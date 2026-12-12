@@ -1,0 +1,44 @@
+/* Turnierbrett-Grün, helle/dunkle Felder, blaue Pfeile, Rot für Drohungen und Fehler */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1412);--ink:light-dark(#141a17,#e9eee9);--mut:light-dark(#5b6660,#9aa59f);--line:light-dark(#dfe5e1,#26302c);--panel:light-dark(#f3f6f2,#17201c);--green:#24452f;--gr2:light-dark(#2f6b45,#7cc495);--lt:#eeeed2;--dk:#769656;--blue:#1f6feb;--red:#e5484d}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.top{background:var(--green);color:#f3f7f1;padding:22px max(4vw,16px) 20px;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between}
+.top a{color:inherit;text-decoration:none}
+.top .brand{font:800 clamp(30px,4vw,44px)/1.05 Archivo,system-ui,sans-serif;letter-spacing:-.02em;margin:0}
+.top p{margin:6px 0 0;max-width:60ch;color:#cfe0d3}
+.prog{min-width:220px;flex:0 1 300px}
+.prog span{display:block;font-size:14px;color:#cfe0d3}
+.bar{height:8px;border-radius:4px;background:rgba(255,255,255,.16);margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:#a8e0b6;width:0;transition:width .4s}
+.app{display:grid;grid-template-columns:230px minmax(0,1fr) minmax(300px,380px);gap:28px;padding:24px max(4vw,16px) 40px;max-width:1360px;margin:0 auto;align-items:start}
+nav.lessons{position:sticky;top:12px;max-height:calc(100svh - 24px);overflow:auto;padding-right:4px}
+nav.lessons h3{font:700 13px/1.2 Archivo,sans-serif;color:var(--mut);margin:18px 0 6px}
+nav.lessons h3:first-child{margin-top:0}
+nav.lessons a{display:flex;gap:8px;align-items:center;padding:7px 10px;border-radius:8px;font-size:15px;min-height:38px;color:inherit;text-decoration:none}
+nav.lessons a:hover{background:var(--panel)}
+nav.lessons a.on{background:var(--green);color:#fff}
+nav.lessons .ok{margin-left:auto;font-size:13px;color:var(--gr2)}
+nav.lessons a.on .ok{color:#a8e0b6}
+footer{border-top:1px solid var(--line);padding:18px max(4vw,16px) 28px;color:var(--mut);font-size:14px;max-width:1360px;margin:0 auto}
+footer a{color:inherit}
+/* Übersicht */
+.home{max-width:1240px;margin:0 auto;padding:28px max(4vw,16px) 48px}
+.home h2{font:800 clamp(22px,2.4vw,28px)/1.1 Archivo,sans-serif;margin:28px 0 12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.cards a{display:block;border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:inherit;text-decoration:none;background:var(--bg)}
+.cards a:hover{border-color:var(--gr2)}
+.cards b{display:block;font:700 17px/1.25 Archivo,sans-serif;margin-bottom:4px}
+.cards span{font-size:15px;color:var(--mut)}
+.cards .ok{float:right;font-size:13px;color:var(--gr2)}
+.start{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;background:#a8e0b6;color:#12301c;font-weight:700;text-decoration:none;margin-top:14px}
+@media(max-width:1100px){
+.app{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px}
+nav.lessons{grid-column:1/-1;position:static;max-height:none;display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+nav.lessons h3{margin:0;align-self:center;white-space:nowrap;padding-left:10px;flex:none}
+nav.lessons a{flex:none;white-space:nowrap;border:1px solid var(--line);border-radius:999px;min-height:40px}
+}
+@media(max-width:640px){.app{grid-template-columns:minmax(0,1fr);padding-top:14px}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}

@@ -1,0 +1,255 @@
+{
+ "titel": "Matt setzen",
+ "lektionen": [
+  {
+   "id": "treppe",
+   "t": "Treppenmatt mit zwei Türmen",
+   "d": "Die Türme sperren abwechselnd eine Reihe ab und schieben den König Stufe für Stufe an den Rand.",
+   "fen": "8/8/8/8/3k4/8/7R/K5R1 w - - 0 1",
+   "start": {
+    "n": "Plan: ein Turm sperrt eine Reihe, der andere gibt auf der nächsten Reihe Schach."
+   },
+   "steps": [
+    {
+     "m": "Rg3",
+     "n": "Die dritte Reihe ist gesperrt.",
+     "a": [
+      "g3a3"
+     ]
+    },
+    {
+     "m": "Kc4"
+    },
+    {
+     "m": "Rh4+",
+     "n": "Schach auf der vierten Reihe, die dritte bleibt zu.",
+     "a": [
+      "h4a4"
+     ],
+     "bad": {
+      "m": [
+       "Rd3",
+       "Kxd3"
+      ],
+      "g": "??",
+      "n": "<b>Td3??</b> Der Turm kommt dem König zu nahe und wird geschlagen. Die Türme immer weit weg vom König halten."
+     }
+    },
+    {
+     "m": "Kb5"
+    },
+    {
+     "m": "Rg5+",
+     "n": "Der andere Turm springt eine Stufe höher."
+    },
+    {
+     "m": "Kc6"
+    },
+    {
+     "m": "Rh6+"
+    },
+    {
+     "m": "Kd7"
+    },
+    {
+     "m": "Rg7+",
+     "n": "Der König steht schon am Rand."
+    },
+    {
+     "m": "Ke8"
+    },
+    {
+     "m": "Rh8#",
+     "n": "Matt. Die Türme bleiben weit weg vom König, damit er sie nicht angreifen kann."
+    }
+   ]
+  },
+  {
+   "id": "kuss",
+   "t": "Dame und König: das Kussmatt",
+   "d": "Die Dame setzt direkt vor dem König matt, gedeckt vom eigenen König. So endet fast jedes Endspiel Dame gegen König.",
+   "fen": "7k/Q7/6K1/8/8/8/8/8 w - - 0 1",
+   "start": {
+    "n": "Der weiße König kontrolliert g7, h7 und f7.",
+    "h": [
+     "f7",
+     "g7",
+     "h7"
+    ]
+   },
+   "steps": [
+    {
+     "m": "Qg7#",
+     "bad": {
+      "m": [
+       "Qf7"
+      ],
+      "g": "??",
+      "n": "<b>Df7??</b> ist <b>Patt</b>: Schwarz steht nicht im Schach, hat aber keinen legalen Zug mehr. Die Partie endet remis."
+     },
+     "n": "<b>Dg7#</b>: Die Dame ist gedeckt, der König kann sie nicht schlagen. Auch Dh7#, Da8# und Db8# setzen hier matt."
+    }
+   ],
+   "puzzle": {
+    "q": "Setze matt. Es gibt sogar vier Lösungen.",
+    "sol": [
+     "Qg7#"
+    ],
+    "alt": [
+     "Qa8#",
+     "Qh7#",
+     "Qb8#"
+    ],
+    "goal": "mate",
+    "hint": "Die Dame darf neben den König, wenn dein König sie deckt."
+   }
+  },
+  {
+   "id": "damematt",
+   "t": "Dame gegen König",
+   "d": "Das wichtigste Grundmatt. Die Dame folgt dem König im Rösselsprung-Abstand und drückt ihn an den Rand. Erst dann kommt der eigene König dazu.",
+   "fen": "8/8/8/4k3/8/8/8/4K2Q w - - 0 1",
+   "start": {
+    "n": "Der schwarze König steht im Zentrum. Plan: Mit der Dame einen Käfig bauen, der mit jedem Zug kleiner wird."
+   },
+   "steps": [
+    {
+     "m": "Qh4",
+     "n": "Die vierte Reihe ist gesperrt. Der König bleibt oben.",
+     "a": [
+      "h4a4"
+     ]
+    },
+    {
+     "m": "Kd5"
+    },
+    {
+     "m": "Qf4",
+     "n": "Die Dame stellt sich einen Springersprung vom König entfernt hin. So nimmt sie ihm viele Felder, ohne angreifbar zu sein.",
+     "h": [
+      "d5"
+     ]
+    },
+    {
+     "m": "Kc5"
+    },
+    {
+     "m": "Qe4",
+     "n": "Sie folgt dem König, immer im Springerabstand."
+    },
+    {
+     "m": "Kd6"
+    },
+    {
+     "m": "Qf5"
+    },
+    {
+     "m": "Kc6"
+    },
+    {
+     "m": "Qe5"
+    },
+    {
+     "m": "Kd7"
+    },
+    {
+     "m": "Qf6"
+    },
+    {
+     "m": "Kc7"
+    },
+    {
+     "m": "Qe6",
+     "n": "Der Käfig wird immer kleiner."
+    },
+    {
+     "m": "Kb7"
+    },
+    {
+     "m": "Qd6"
+    },
+    {
+     "m": "Kc8"
+    },
+    {
+     "m": "Qe7"
+    },
+    {
+     "m": "Kb8"
+    },
+    {
+     "m": "Qd7",
+     "n": "Geschafft: Der König pendelt nur noch zwischen a8 und b8. Jetzt holt Weiß den eigenen König.",
+     "h": [
+      "a8",
+      "b8"
+     ]
+    },
+    {
+     "m": "Ka8"
+    },
+    {
+     "m": "Kd2",
+     "n": "Der König marschiert heran. Die Dame bleibt stehen.",
+     "a": [
+      "d2b6"
+     ]
+    },
+    {
+     "m": "Kb8"
+    },
+    {
+     "m": "Kc3"
+    },
+    {
+     "m": "Ka8"
+    },
+    {
+     "m": "Kb4"
+    },
+    {
+     "m": "Kb8"
+    },
+    {
+     "m": "Kb5"
+    },
+    {
+     "m": "Ka8",
+     "n": "<b>Achtung, Pattgefahr!</b> Immer prüfen, ob der Gegner nach deinem Zug noch ein Feld hat."
+    },
+    {
+     "m": "Kb6",
+     "n": "Der König deckt a7, b7 und c7.",
+     "h": [
+      "a7",
+      "b7",
+      "c7"
+     ],
+     "bad": {
+      "m": [
+       "Qc7"
+      ],
+      "g": "??",
+      "n": "<b>Dc7??</b> ist Patt: Der König a8 steht nicht im Schach und hat kein freies Feld. Remis statt Sieg."
+     }
+    },
+    {
+     "m": "Kb8"
+    },
+    {
+     "m": "Qd8#",
+     "n": "Matt auf der Grundreihe. Übe das, bis du es in unter 10 Zügen schaffst."
+    }
+   ],
+   "puzzle": {
+    "fen": "1k6/3Q4/1K6/8/8/8/8/8 w - - 0 1",
+    "q": "Setze matt. Vorsicht vor Patt.",
+    "sol": [
+     "Qd8#"
+    ],
+    "goal": "mate",
+    "hint": "Die Dame gibt Schach entlang der achten Reihe oder geht neben den König, wenn er sie nicht schlagen kann."
+   }
+  }
+ ]
+}

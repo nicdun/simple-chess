@@ -1,0 +1,66 @@
+---
+import '../styles/global.css';
+import { kapitel, lektionen, anzahlAufgaben } from '../lib/kurs';
+interface Props { title: string; description: string; aktiv?: string; nav?: boolean }
+const { title, description, aktiv, nav = false } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const href = (id: string) => `${base}${id}/`;
+---
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+Symbols+2&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="top">
+    <div>
+      <a class="brand" href={base}>Schach lernen</a>
+      <p>Vom ersten Zug bis zur Meisterpartie: Lektionen mit Brett, Pfeilen, Fehlervarianten und Aufgaben zum Selbstlösen.</p>
+    </div>
+    <div class="prog"><span id="pt">{anzahlAufgaben} Aufgaben · {lektionen.length} Lektionen</span><div class="bar"><i id="pb"></i></div></div>
+  </header>
+  {nav ? (
+    <main class="app">
+      <nav class="lessons" aria-label="Lektionen">
+        {kapitel.map((k) => (
+          <>
+            <h3>{k.titel}</h3>
+            {k.lektionen.map((l) => (
+              <a href={href(l.id)} class={l.id === aktiv ? 'on' : ''} data-id={l.id} data-puzzle={l.puzzle ? '1' : undefined} aria-current={l.id === aktiv ? 'page' : undefined}>{l.t}<span class="ok"></span></a>
+            ))}
+          </>
+        ))}
+      </nav>
+      <slot />
+    </main>
+  ) : <slot />}
+  <footer>
+    Für Einsteiger, die die Regeln kennen und selten spielen. Notation deutsch (K König, D Dame, T Turm, L Läufer, S Springer). Blaue Pfeile zeigen Pläne, rote Drohungen. Der rote Knopf „Falscher Zug“ zeigt, was nach einem Fehler passiert. Dein Fortschritt bleibt in diesem Browser gespeichert. Tasten: ← und → blättern durch die Züge.
+  </footer>
+  <script is:inline define:vars={{ total: anzahlAufgaben, lessons: lektionen.length }}>
+    function paint() {
+      let p = { seen: {}, solved: {} };
+      try { p = Object.assign(p, JSON.parse(localStorage.getItem('schachkurs1') || '{}')); } catch (e) {}
+      p.seen = p.seen || {}; p.solved = p.solved || {};
+      document.querySelectorAll('[data-id]').forEach((a) => {
+        const id = a.dataset.id, ok = a.querySelector('.ok');
+        if (ok) ok.textContent = a.dataset.puzzle ? (p.solved[id] ? 'gelöst' : '') : (p.seen[id] ? '✓' : '');
+      });
+      const n = Object.keys(p.solved).length;
+      document.getElementById('pt').textContent = `${n} von ${total} Aufgaben gelöst · ${Object.keys(p.seen).length} von ${lessons} Lektionen angesehen`;
+      document.getElementById('pb').style.width = (100 * n / total) + '%';
+    }
+    paint();
+    window.addEventListener('kurs-progress', paint);
+    const on = document.querySelector('nav.lessons a.on');
+    if (on && innerWidth <= 1100) on.scrollIntoView({ block: 'nearest', inline: 'center' });
+  </script>
+</body>
+</html>

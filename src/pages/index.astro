@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import { kapitel } from '../lib/kurs';
+const base = import.meta.env.BASE_URL;
+const erste = kapitel[0].lektionen[0];
+---
+<Base title="Schach lernen" description="Interaktiver Schachkurs auf Deutsch: Lektionen mit animiertem Brett, Fehlervarianten und Aufgaben, von den Grundlagen bis zur Meisterpartie.">
+  <div class="home">
+    <p>Klick dich durch die Kapitel der Reihe nach oder spring direkt zu einem Thema. Jede Lektion zeigt die Züge auf dem Brett, erklärt typische Fehler und hat oft eine Aufgabe zum Selbstlösen.</p>
+    <a class="start" href={`${base}${erste.id}/`}>Mit der ersten Lektion starten →</a>
+    {kapitel.map((k) => (
+      <section>
+        <h2>{k.titel}</h2>
+        <div class="cards">
+          {k.lektionen.map((l) => (
+            <a href={`${base}${l.id}/`} data-id={l.id} data-puzzle={l.puzzle ? '1' : undefined}><span class="ok"></span><b>{l.t}</b><span>{l.d}</span></a>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</Base>

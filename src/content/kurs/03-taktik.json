@@ -1,0 +1,245 @@
+{
+ "titel": "Taktik",
+ "lektionen": [
+  {
+   "id": "gabel",
+   "t": "Die Gabel",
+   "d": "Eine Figur greift zwei gegnerische Figuren gleichzeitig an. Nur eine kann sich retten. Der Springer ist der König der Gabeln.",
+   "fen": "q3k3/8/8/1N6/8/8/8/4K3 w - - 0 1",
+   "start": {
+    "n": "Die schwarze Dame steht auf a8, der König auf e8. Gibt es ein Feld, das beide angreift?",
+    "h": [
+     "a8",
+     "e8"
+    ]
+   },
+   "steps": [
+    {
+     "m": "Nc7+",
+     "g": "!",
+     "bad": {
+      "m": [
+       "Nd6+",
+       "Kd7"
+      ],
+      "g": "?",
+      "n": "<b>Sd6+?</b> gibt auch Schach, greift aber die Dame nicht an. Danach steht der Springer sogar selbst angegriffen."
+     },
+     "n": "<b>Sc7+</b>: Schach und gleichzeitig Angriff auf die Dame.",
+     "a": [
+      "!c7e8",
+      "!c7a8"
+     ]
+    },
+    {
+     "m": "Kd7",
+     "n": "Der König muss weg. Die Dame bleibt schutzlos."
+    },
+    {
+     "m": "Nxa8",
+     "n": "Weiß gewinnt die Dame für nichts."
+    }
+   ],
+   "puzzle": {
+    "q": "Weiß am Zug gewinnt die Dame.",
+    "sol": [
+     "Nc7+"
+    ],
+    "hint": "Suche ein Springerfeld, das a8 und e8 gleichzeitig berührt."
+   }
+  },
+  {
+   "id": "fesselung",
+   "t": "Die Fesselung",
+   "d": "Eine Figur darf nicht ziehen, weil sonst eine wertvollere dahinter fällt. Ist der König dahinter, ist der Zug sogar verboten.",
+   "fen": "4k3/1p5p/2n5/8/3P4/8/8/4KB2 w - - 0 1",
+   "start": {
+    "n": "Springer c6 und König e8 stehen auf derselben Diagonale.",
+    "a": [
+     "f1b5"
+    ]
+   },
+   "steps": [
+    {
+     "m": "Bb5",
+     "n": "<b>Lb5</b> fesselt den Springer an den König. Er darf nicht mehr ziehen.",
+     "a": [
+      "b5e8"
+     ]
+    },
+    {
+     "m": "h6",
+     "n": "Schwarz hat keine gute Verteidigung."
+    },
+    {
+     "m": "d5",
+     "g": "!",
+     "n": "Den gefesselten Springer greift man mit einem Bauern an. Er kann nicht fliehen.",
+     "a": [
+      "!d5c6"
+     ],
+     "bad": {
+      "m": [
+       "Bxc6+",
+       "bxc6"
+      ],
+      "g": "?!",
+      "n": "<b>Lxc6+?!</b> tauscht nur Läufer gegen Springer. Die Fesselung ist weg, und Weiß hat nichts gewonnen."
+     }
+    },
+    {
+     "m": "h5"
+    },
+    {
+     "m": "dxc6"
+    },
+    {
+     "m": "bxc6",
+     "n": "Weiß hat einen Springer gegen einen Bauern gewonnen."
+    }
+   ],
+   "puzzle": {
+    "fen": "4k3/1p6/2n4p/1B6/3P4/8/8/4K3 w - - 0 2",
+    "q": "Der Springer ist gefesselt. Wie gewinnst du ihn?",
+    "sol": [
+     "d5"
+    ],
+    "hint": "Greif ihn mit der billigsten Figur an."
+   }
+  },
+  {
+   "id": "spiess",
+   "t": "Der Spieß",
+   "d": "Das Gegenteil der Fesselung: die wertvollere Figur steht vorne, muss ausweichen und gibt die Figur dahinter frei.",
+   "fen": "8/8/8/8/2k3q1/8/8/R6K w - - 0 1",
+   "start": {
+    "n": "König c4 und Dame g4 stehen auf derselben Reihe.",
+    "h": [
+     "c4",
+     "g4"
+    ]
+   },
+   "steps": [
+    {
+     "m": "Ra4+",
+     "g": "!",
+     "bad": {
+      "m": [
+       "Rc1+",
+       "Kd3"
+      ],
+      "g": "?",
+      "n": "<b>Tc1+?</b> Schach von der falschen Seite: Hinter dem König steht nichts. Der König weicht aus, und die Dame bleibt."
+     },
+     "n": "<b>Ta4+</b>: Schach entlang der vierten Reihe.",
+     "a": [
+      "!a4c4"
+     ]
+    },
+    {
+     "m": "Kb5",
+     "n": "Der König muss die Reihe verlassen."
+    },
+    {
+     "m": "Rxg4",
+     "n": "Die Dame dahinter fällt."
+    }
+   ],
+   "puzzle": {
+    "q": "Weiß am Zug gewinnt die Dame.",
+    "sol": [
+     "Ra4+"
+    ],
+    "hint": "Gib Schach auf der Reihe, auf der beide stehen."
+   }
+  },
+  {
+   "id": "abzug",
+   "t": "Das Abzugsschach",
+   "d": "Eine Figur zieht weg und gibt dabei die Linie einer anderen Figur frei. Das Schach kommt von hinten, die ziehende Figur greift frei an.",
+   "fen": "4k3/8/8/8/q3N3/8/8/4R1K1 w - - 0 1",
+   "start": {
+    "n": "Der Springer e4 steht zwischen Turm e1 und König e8.",
+    "a": [
+     "e1e8"
+    ]
+   },
+   "steps": [
+    {
+     "m": "Nc3+",
+     "g": "!",
+     "bad": {
+      "m": [
+       "Ng5+",
+       "Kf8"
+      ],
+      "g": "?",
+      "n": "<b>Sg5+?</b> ist auch ein Abzugsschach, aber von g5 greift der Springer nichts an. Die Dame bleibt heil."
+     },
+     "n": "<b>Sc3+</b>: Der Turm gibt Schach, der Springer greift die Dame an.",
+     "a": [
+      "!e1e8",
+      "!c3a4"
+     ]
+    },
+    {
+     "m": "Kf7",
+     "n": "Schwarz muss zuerst das Schach beantworten."
+    },
+    {
+     "m": "Nxa4",
+     "n": "Und die Dame ist weg."
+    }
+   ],
+   "puzzle": {
+    "q": "Gewinne die schwarze Dame.",
+    "sol": [
+     "Nc3+"
+    ],
+    "alt": [
+     "Nc5+"
+    ],
+    "hint": "Zieh den Springer so, dass der Turm Schach gibt."
+   }
+  },
+  {
+   "id": "grundreihe",
+   "t": "Das Grundreihenmatt",
+   "d": "Der König ist hinter seinen eigenen Bauern eingesperrt. Ein Turm oder eine Dame auf der letzten Reihe setzt matt.",
+   "fen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+   "start": {
+    "n": "Die Bauern f7, g7 und h7 nehmen dem König jedes Fluchtfeld.",
+    "h": [
+     "f7",
+     "g7",
+     "h7"
+    ]
+   },
+   "steps": [
+    {
+     "m": "Rd8#",
+     "bad": {
+      "m": [
+       "Rd7",
+       "h6"
+      ],
+      "g": "?",
+      "n": "<b>Td7?</b> verpasst das Matt. Schwarz macht mit h6 ein Luftloch, und die Chance ist vorbei."
+     },
+     "n": "<b>Td8#</b>. Gegenmittel im eigenen Spiel: rechtzeitig ein Luftloch machen, zum Beispiel h6.",
+     "a": [
+      "d8g8"
+     ]
+    }
+   ],
+   "puzzle": {
+    "q": "Matt in einem Zug.",
+    "sol": [
+     "Rd8#"
+    ],
+    "goal": "mate",
+    "hint": "Die achte Reihe ist offen."
+   }
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "titel": "Taktik-Training",
+ "lektionen": [
+  {
+   "id": "t-ersticken",
+   "type": "puzzle",
+   "t": "Ersticktes Matt",
+   "d": "Der König wird von seinen eigenen Figuren eingemauert.",
+   "puzzle": {
+    "fen": "6rk/6pp/7N/8/8/8/8/6K1 w - - 0 1",
+    "q": "Matt in einem Zug.",
+    "sol": [
+     "Nf7#"
+    ],
+    "goal": "mate",
+    "hint": "Nur der Springer kann über die Mauer springen."
+   }
+  },
+  {
+   "id": "t-schwarz",
+   "type": "puzzle",
+   "t": "Grundreihe mit Schwarz",
+   "d": "Jetzt spielst du Schwarz, das Brett ist gedreht.",
+   "puzzle": {
+    "fen": "3r2k1/5ppp/8/8/8/8/5PPP/6K1 b - - 0 1",
+    "q": "Schwarz setzt matt in einem Zug.",
+    "sol": [
+     "Rd1#"
+    ],
+    "goal": "mate",
+    "hint": "Der weiße König ist eingesperrt wie im Grundreihenmatt."
+   }
+  },
+  {
+   "id": "t-damengabel",
+   "type": "puzzle",
+   "t": "Damengabel",
+   "d": "Auch die Dame kann zwei Ziele auf einmal angreifen.",
+   "puzzle": {
+    "fen": "r5k1/6pp/8/8/8/8/5PPP/3Q2K1 w - - 0 1",
+    "q": "Gewinne den Turm a8.",
+    "sol": [
+     "Qd5+"
+    ],
+    "hint": "Ein Schach entlang der Diagonale, das gleichzeitig a8 trifft."
+   }
+  },
+  {
+   "id": "t-sgabel",
+   "type": "puzzle",
+   "t": "Springergabel",
+   "d": "König und Turm auf einem Springerfeld.",
+   "puzzle": {
+    "fen": "2r3k1/5ppp/8/3N4/8/8/5PPP/6K1 w - - 0 1",
+    "q": "Gewinne den Turm.",
+    "sol": [
+     "Ne7+"
+    ],
+    "hint": "Welches Springerfeld berührt g8 und c8?"
+   }
+  },
+  {
+   "id": "t-bgabel",
+   "type": "puzzle",
+   "t": "Bauerngabel",
+   "d": "Auch der kleinste Stein kann zwei Figuren angreifen.",
+   "puzzle": {
+    "fen": "4k3/8/2n1b3/8/3P4/8/8/4K3 w - - 0 1",
+    "q": "Gewinne eine Figur.",
+    "sol": [
+     "d5"
+    ],
+    "hint": "Ein Bauer schlägt schräg nach links und rechts."
+   }
+  },
+  {
+   "id": "t-sgabel-s",
+   "type": "puzzle",
+   "t": "Gabel mit Schwarz",
+   "d": "Du spielst Schwarz.",
+   "puzzle": {
+    "fen": "4k3/8/8/8/3n4/8/3Q4/6K1 b - - 0 1",
+    "q": "Schwarz gewinnt die Dame.",
+    "sol": [
+     "Nf3+"
+    ],
+    "hint": "Schach und Angriff zugleich."
+   }
+  },
+  {
+   "id": "t-lspiess",
+   "type": "puzzle",
+   "t": "Läuferspieß",
+   "d": "Schach auf der Diagonale, dahinter wartet der Turm.",
+   "puzzle": {
+    "fen": "6r1/8/8/3k4/8/8/8/3B3K w - - 0 1",
+    "q": "Gewinne den Turm.",
+    "sol": [
+     "Bb3+"
+    ],
+    "hint": "König d5 und Turm g8 stehen auf einer Diagonale."
+   }
+  },
+  {
+   "id": "t-tfessel",
+   "type": "puzzle",
+   "t": "Damenfang durch Fesselung",
+   "d": "Eine gefesselte Dame ist so gut wie verloren.",
+   "puzzle": {
+    "fen": "4k3/8/8/4q3/8/8/5K2/R7 w - - 0 1",
+    "q": "Gewinne die Dame für einen Turm.",
+    "sol": [
+     "Re1"
+    ],
+    "hint": "Stell den Turm hinter die Dame auf die Linie des Königs."
+   }
+  },
+  {
+   "id": "t-lfessel",
+   "type": "puzzle",
+   "t": "Fesselung mit dem Läufer",
+   "d": "Die Dame steht auf der Diagonale vor ihrem König.",
+   "puzzle": {
+    "fen": "7k/8/8/4q3/8/2P5/5B2/6K1 w - - 0 1",
+    "q": "Gewinne die Dame.",
+    "sol": [
+     "Bd4"
+    ],
+    "hint": "Der Bauer c3 deckt das entscheidende Feld."
+   }
+  },
+  {
+   "id": "t-umw",
+   "type": "puzzle",
+   "t": "Umwandeln mit Schlagen",
+   "d": "Ein Bauer kann auch schräg auf die letzte Reihe.",
+   "puzzle": {
+    "fen": "r5k1/1P6/8/8/8/8/8/6K1 w - - 0 1",
+    "q": "Weiß gewinnt.",
+    "sol": [
+     "bxa8=Q+"
+    ],
+    "alt": [
+     "bxa8=R+"
+    ],
+    "hint": "b8 ist bewacht, aber a8 ist ein Ziel."
+   }
+  },
+  {
+   "id": "t-dlmatt",
+   "type": "puzzle",
+   "t": "Dame und Läufer",
+   "d": "Der klassische Angriff auf h7.",
+   "puzzle": {
+    "fen": "r4rk1/ppp2pp1/8/7Q/8/3B4/PPP2PPP/R3K3 w Q - 0 1",
+    "q": "Matt in einem Zug.",
+    "sol": [
+     "Qh7#"
+    ],
+    "goal": "mate",
+    "hint": "Der Läufer d3 deckt ein Feld neben dem König."
+   }
+  },
+  {
+   "id": "t-sdmatt",
+   "type": "puzzle",
+   "t": "Dame und Springer",
+   "d": "Der Springer deckt die Dame.",
+   "puzzle": {
+    "fen": "5rk1/5ppp/8/6NQ/8/8/5PPP/6K1 w - - 0 1",
+    "q": "Matt in einem Zug.",
+    "sol": [
+     "Qxh7#"
+    ],
+    "goal": "mate",
+    "hint": "Schlag dort, wo der Springer mithilft."
+   }
+  },
+  {
+   "id": "t-treppe2",
+   "type": "puzzle",
+   "t": "Treppe in zwei Zügen",
+   "d": "Ein Turm sperrt, der andere setzt matt.",
+   "puzzle": {
+    "fen": "6k1/8/8/8/8/8/R7/1R4K1 w - - 0 1",
+    "q": "Matt in zwei Zügen.",
+    "sol": [
+     "Ra7",
+     "Kf8",
+     "Rb8#"
+    ],
+    "goal": "mate",
+    "alt": [
+     "Rb7"
+    ],
+    "hint": "Erst die siebte Reihe sperren, dann auf der achten Schach geben."
+   }
+  },
+  {
+   "id": "t-philidor",
+   "type": "puzzle",
+   "t": "Philidors Vermächtnis",
+   "d": "Ein Damenopfer, dann ersticktes Matt.",
+   "puzzle": {
+    "fen": "5r1k/6pp/7N/8/8/1Q6/6PP/6K1 w - - 0 1",
+    "q": "Matt in zwei Zügen.",
+    "sol": [
+     "Qg8+",
+     "Rxg8",
+     "Nf7#"
+    ],
+    "goal": "mate",
+    "hint": "Opfere die Dame auf einem Feld, das der Springer deckt."
+   }
+  }
+ ]
+}

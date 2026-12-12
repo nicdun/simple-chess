@@ -1,0 +1,178 @@
+{
+ "titel": "Meisterpartie",
+ "lektionen": [
+  {
+   "id": "oper",
+   "t": "Morphys Opernpartie, 1858",
+   "d": "Paul Morphy gegen den Herzog von Braunschweig und Graf Isouard, gespielt in einer Loge der Pariser Oper. Die berühmteste Lehrpartie über Entwicklung.",
+   "start": {
+    "n": "Achte bei jedem Zug darauf, wie viele Figuren jede Seite schon im Spiel hat."
+   },
+   "steps": [
+    {
+     "m": "e4"
+    },
+    {
+     "m": "e5"
+    },
+    {
+     "m": "Nf3"
+    },
+    {
+     "m": "d6",
+     "n": "Philidor-Verteidigung: solide, aber passiv."
+    },
+    {
+     "m": "d4",
+     "n": "Weiß öffnet das Zentrum."
+    },
+    {
+     "m": "Bg4",
+     "n": "Fesselt den Springer an die Dame.",
+     "a": [
+      "g4d1"
+     ]
+    },
+    {
+     "m": "dxe5"
+    },
+    {
+     "m": "Bxf3",
+     "n": "Schwarz gibt den Läufer ab, um den Bauern zurückzuholen."
+    },
+    {
+     "m": "Qxf3"
+    },
+    {
+     "m": "dxe5"
+    },
+    {
+     "m": "Bc4",
+     "n": "Der Läufer zielt auf f7.",
+     "a": [
+      "!c4f7"
+     ]
+    },
+    {
+     "m": "Nf6",
+     "g": "?",
+     "n": "Schwarz übersieht die Doppeldrohung."
+    },
+    {
+     "m": "Qb3",
+     "n": "Doppelangriff auf f7 und b7.",
+     "a": [
+      "!b3f7",
+      "!b3b7"
+     ]
+    },
+    {
+     "m": "Qe7",
+     "n": "Deckt f7, blockiert aber den eigenen Läufer f8."
+    },
+    {
+     "m": "Nc3",
+     "g": "!",
+     "bad": {
+      "m": [
+       "Qxb7",
+       "Qb4+"
+      ],
+      "g": "?!",
+      "n": "<b>8.Dxb7?!</b> Bauernraub: Schwarz bietet mit Db4+ den Damentausch an, und der weiße Angriff ist vorbei."
+     },
+     "n": "Morphy nimmt b7 nicht. Entwicklung geht vor Bauernraub."
+    },
+    {
+     "m": "c6"
+    },
+    {
+     "m": "Bg5",
+     "n": "Fesselt den Springer f6. Weiß hat fast alles entwickelt, Schwarz kaum etwas.",
+     "a": [
+      "g5f6"
+     ]
+    },
+    {
+     "m": "b5",
+     "n": "Schwarz will den Läufer c4 vertreiben."
+    },
+    {
+     "m": "Nxb5",
+     "g": "!",
+     "n": "Ein Opfer, um Linien gegen den König zu öffnen."
+    },
+    {
+     "m": "cxb5"
+    },
+    {
+     "m": "Bxb5+",
+     "n": "Schach. Die schwarzen Figuren stehen sich gegenseitig im Weg."
+    },
+    {
+     "m": "Nbd7"
+    },
+    {
+     "m": "O-O-O",
+     "n": "Lange Rochade, der Turm kommt mit Wucht auf die d-Linie.",
+     "a": [
+      "d1d7"
+     ]
+    },
+    {
+     "m": "Rd8"
+    },
+    {
+     "m": "Rxd7",
+     "g": "!",
+     "n": "Noch ein Opfer, der Springer d7 war gefesselt."
+    },
+    {
+     "m": "Rxd7"
+    },
+    {
+     "m": "Rd1",
+     "n": "Neue Kraft gegen den gefesselten Turm d7.",
+     "a": [
+      "d1d7"
+     ]
+    },
+    {
+     "m": "Qe6",
+     "n": "Schwarz bietet den Damentausch an."
+    },
+    {
+     "m": "Bxd7+"
+    },
+    {
+     "m": "Nxd7"
+    },
+    {
+     "m": "Qb8+",
+     "g": "!!",
+     "n": "<b>Das Damenopfer!</b> Der Springer muss schlagen …",
+     "a": [
+      "!b3b8"
+     ]
+    },
+    {
+     "m": "Nxb8"
+    },
+    {
+     "m": "Rd8#",
+     "n": "… und der Turm setzt matt. Weiß hat Dame, Turm, Läufer und Springer geopfert. Lehre: schnelle Entwicklung und offene Linien schlagen Material."
+    }
+   ],
+   "puzzle": {
+    "fen": "4kb1r/p2n1ppp/4q3/4p1B1/4P3/1Q6/PPP2PPP/2KR4 w k - 0 16",
+    "q": "Finde Morphys Schlusskombination: Matt in zwei.",
+    "sol": [
+     "Qb8+",
+     "Nxb8",
+     "Rd8#"
+    ],
+    "hint": "Lenke den Springer d7 ab, der d8 deckt."
+   }
+  }
+ ]
+}
